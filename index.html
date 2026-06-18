@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Ultimate Bestie Archive ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div class="stars"></div>
+    <div id="hearts-container"></div>
+
+    <audio id="bg-music" src="assets/bg-music.mp3" loop></audio>
+    <audio id="voice-msg" src="assets/voice.mp3"></audio>
+
+    <div class="wrapper">
+        <div id="memory-box" class="closed-box" onclick="openBox()">
+            <div class="box-lid">🎁</div>
+            <h2>Open Your Premium Memory Book</h2>
+            <p class="hint-text">Ek aisi duniya jo sirf tumhare liye banayi hai...</p>
+        </div>
+
+        <div id="content-container" class="hidden">
+            
+            <div class="glass-card">
+                <span class="tag">OUR TIMELINE</span>
+                <h3>Ek doosre ko jhelte hue itna time ho gaya ⏳</h3>
+                <div id="friendship-counter" class="counter-text">Loading seconds...</div>
+            </div>
+
+            <div class="glass-card music-card" onclick="toggleMusic()">
+                <div class="vinyl-disk" id="vinyl">
+                    <div class="vinyl-center"></div>
+                </div>
+                <p class="item-label">🎵 Humara song sunne ke liye vinyl pe tap karo</p>
+            </div>
+
+            <div class="glass-card voice-card">
+                <span class="tag">AUDIO NOTE</span>
+                <h3>Meri aawaz suno 🎤</h3>
+                <button class="btn-premium mic-btn" onclick="playVoiceNote()">▶️ Play My Voice Note</button>
+            </div>
+
+            <div class="glass-card polaroid-item">
+                <span class="tag">MEMORY WALL</span>
+                <div class="slideshow-container">
+                    
+                    <div class="mySlides fade">
+                        <div class="polaroid-wrapper">
+                            <img src="assets/photo1.jpg" class="polaroid-img" alt="Memory 1">
+                        </div>
+                        <p class="polaroid-caption">Agar mere paas har us pal ke liye ek taara hota jab tumne mujhe hasaya, toh mere haath me poori galaxy hoti. ✨</p>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="polaroid-wrapper">
+                            <img src="assets/photo2.jpg" class="polaroid-img" alt="Memory 2">
+                        </div>
+                        <p class="polaroid-caption">Humare paas zyada perfect pics nahi hain, kyunki hum badshaho ki tarah pagal panti karne me busy rehte hain! 😂❤️</p>
+                    </div>
+
+                    <div class="mySlides fade">
+                        <div class="polaroid-wrapper">
+                            <img src="assets/photo3.jpg" class="polaroid-img" alt="Memory 3">
+                        </div>
+                        <p class="polaroid-caption">Zindagi chahe kitni bhi crazy ho jaye, ye pata hona ki tum hamesha mere sath ho, sab theek kar deta hai. 🎒🏡</p>
+                    </div>
+
+                    <div class="mySlides fade">
+                        <div class="polaroid-wrapper">
+                            <img src="assets/photo4.jpg" class="polaroid-img" alt="Memory 4">
+                        </div>
+                        <p class="polaroid-caption">Best friends wahi hote hain jo aapke gusse ke peeche ka dukh aur hasi ke peeche ka pagalpan samajh sakein. 🌸💫</p>
+                    </div>
+
+                    <div class="mySlides fade">
+                        <div class="polaroid-wrapper">
+                            <img src="assets/photo5.jpg" class="polaroid-img" alt="Memory 5">
+                        </div>
+                        <p class="polaroid-caption">Pata nahi kaise par tum meri har boring story ko bhi itne dhyan se sunte ho, thank you! 🤗✨</p>
+                    </div>
+
+                    <div class="mySlides fade">
+                        <div class="polaroid-wrapper">
+                            <img src="assets/photo6.jpg" class="polaroid-img" alt="Memory 6">
+                        </div>
+                        <p class="polaroid-caption">Log kehte hain dosti anmol hoti hai, maine tumse dosti karke ye sach me feel kiya hai. 💎❤️</p>
+                    </div>
+
+                    <div class="mySlides fade">
+                        <div class="polaroid-wrapper">
+                            <img src="assets/photo7.jpg" class="polaroid-img" alt="Memory 7">
+                        </div>
+                        <p class="polaroid-caption">Wese toh tum thode se pagal ho, par mere liye tum sabse best ho! 🤫🤪</p>
+                    </div>
+
+                    <div class="mySlides fade">
+                        <div class="polaroid-wrapper">
+                            <img src="assets/photo8.jpg" class="polaroid-img" alt="Memory 8">
+                        </div>
+                        <p class="polaroid-caption">Yaad hai ye din? Kitna maza kiya tha humne! Aise aur bohot saare din abhi aane baaki hain. 🎢🔥</p>
+                    </div>
+
+                    <div class="mySlides fade">
+                        <div class="polaroid-wrapper">
+                            <img src="assets/photo9.jpg" class="polaroid-img" alt="Memory 9">
+                        </div>
+                        <p class="polaroid-caption">Zindagi me bohot log aate jaate hain, par tum jaisa koi hamesha ke liye dil me ruk jata hai. 🔐💖</p>
+                    </div>
+
+                    <div class="mySlides fade">
+                        <div class="polaroid-wrapper">
+                            <img src="assets/photo10.jpg" class="polaroid-img" alt="Memory 10">
+                        </div>
+                        <p class="polaroid-caption">Har ek meme, har ek late night chat, aur har ek bekar ka joke... dosti ki sabse best memories hain. Love ya bestie! ♾️🌷</p>
+                    </div>
+
+                    <a class="prev" onclick="plusSlides(-1)">❮</a>
+                    <a class="next" onclick="plusSlides(1)">❯</a>
+                </div>
+            </div>
+
+            <div class="glass-card jar-card">
+                <span class="tag">INTERACTIVE</span>
+                <h3>The Friendship Jar 💖</h3>
+                <div class="jar-icon" onclick="pullFromJar()">🫙</div>
+                <div id="jar-message" class="jar-text">Jar pe tap karo aur jaano ki tum itne awesome kyun ho!</div>
+            </div>
+
+            <div class="glass-card letters-card">
+                <span class="tag">READ ON MOOD</span>
+                <h3>"Open When..." Letters 💌</h3>
+                <div class="letters-grid">
+                    <button class="btn-sub" onclick="openLetter('sad')">Jab Tum Sad Ho 🥺</button>
+                    <button class="btn-sub" onclick="openLetter('bored')">Jab Tum Bored Ho 🥱</button>
+                    <button class="btn-sub" onclick="openLetter('mad')">Jab Tum Mujhse Gussa Ho 😤</button>
+                </div>
+                <div id="letter-display" class="letter-reveal hidden"></div>
+            </div>
+
+            <div class="glass-card quiz-card" id="quiz-sec">
+                <span class="tag">GAME ZONE</span>
+                <h3>Humara Chota Sa Test 🎮</h3>
+                <p id="q-text">Hum dono me se sabse zyada dramatic kaun hai?</p>
+                <div class="quiz-options">
+                    <button class="btn-option" onclick="answerQuiz(true)">Definitely Tum 👑</button>
+                    <button class="btn-option" onclick="answerQuiz(false)">Main (Bilkul nahi) 🤫</button>
+                </div>
+                <p id="quiz-res" class="feedback-text"></p>
+            </div>
+
+            <div class="glass-card certificate-card locked" id="cert-card">
+                <div class="lock-screen" id="cert-lock">🔒 Upar ka quiz complete karo apna award unlock karne ke liye!</div>
+                <div class="certificate">
+                    <div class="cert-border">
+                        <span class="cert-badge">🏆</span>
+                        <h2>Official Certificate</h2>
+                        <p class="cert-p">Ye award poore dil se diya jata hai</p>
+                        <h1 class="bestie-name">[Ms.Soniya]</h1>
+                        <p class="cert-p">Duniya ki sabse zyada tolerable, pyaari, aur World's #1 Best Friend hone ke liye.</p>
+                        <div class="cert-sign">Signed: Your DIPU</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card final-letter-card">
+                <span class="tag">THE FINAL SURPRISE</span>
+                <div class="envelope" onclick="unfoldLetterAnimation(this)">
+                    <div class="env-flap"></div>
+                    <div class="env-text">Letter padhne ke liye tap karo 💌</div>
+                </div>
+                <div id="actual-letter" class="actual-letter-content hidden">
+                    <h3>Dearest Friend, ❤️</h3>
+                    <p>Tumhare liye ye poori digital jagah banana bas ek chota sa reminder tha ki tum meri life me kitna matter karte ho. Koi birthday nahi hai, koi logic nahi hai—bas humari dosti ke liye ek chota sa gift.</p>
+                    <p>Meri is crazy universe ka hissa banne ke liye thank you. Hamesha aise hi chamakhte rehna! ✨</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
